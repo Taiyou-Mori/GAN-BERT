@@ -1,0 +1,19 @@
+# データセットを除外
+rakuten_data/
+
+# Python 仮想環境
+venv/
+.venv/
+
+# データセット
+rakuten_data/
+data/
+
+bert-japanese/
+
+# モデルや重いファイル
+*.pt
+*.bin
+*.pth
+*.so
+*.zip
